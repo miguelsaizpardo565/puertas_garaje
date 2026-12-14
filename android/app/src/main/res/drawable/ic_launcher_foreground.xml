@@ -1,0 +1,114 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Fondo de base circular/squircle integrado (para ic_launcher_background) -->
+    <!-- Nota: En Android Adaptive Icons, el background va por separado, pero incluimos el arte centrado en los 108dp -->
+
+    <!-- Grupo Principal centrado (Zona segura de 72x72 dp en el centro de los 108dp) -->
+    <group
+        android:translateX="18"
+        android:translateY="18">
+
+        <!-- Silueta/Tejado del Garaje -->
+        <path
+            android:fillColor="#1E293B"
+            android:strokeColor="#38BDF8"
+            android:strokeWidth="2.5"
+            android:strokeLineJoin="round"
+            android:pathData="M36,6 L68,26 L68,66 L4,66 L4,26 Z" />
+
+        <path
+            android:fillColor="#0F172A"
+            android:strokeColor="#38BDF8"
+            android:strokeWidth="2"
+            android:strokeLineJoin="round"
+            android:pathData="M36,6 L4,26 M36,6 L68,26" />
+
+        <!-- Puerta Izquierda (Sección Arriba) -->
+        <path
+            android:fillColor="#1E293B"
+            android:strokeColor="#0284C7"
+            android:strokeWidth="1.5"
+            android:pathData="M10,32 H32 V62 H10 Z" />
+        <!-- Lamas horizontales puerta izquierda -->
+        <path
+            android:strokeColor="#0284C7"
+            android:strokeWidth="1"
+            android:pathData="M10,38 H32 M10,44 H32 M10,50 H32 M10,56 H32" />
+
+        <!-- Flecha Arriba (Puerta Izquierda) -->
+        <path
+            android:fillColor="#38BDF8"
+            android:pathData="M21,43 L21,37 L18,37 L21,34 L24,37 L21,37 Z" />
+
+        <!-- Puerta Derecha (Sección Abajo) -->
+        <path
+            android:fillColor="#1E293B"
+            android:strokeColor="#0284C7"
+            android:strokeWidth="1.5"
+            android:pathData="M40,32 H62 V62 H40 Z" />
+        <!-- Lamas horizontales puerta derecha -->
+        <path
+            android:strokeColor="#0284C7"
+            android:strokeWidth="1"
+            android:pathData="M40,38 H62 M40,44 H62 M40,50 H62 M40,56 H62" />
+
+        <!-- Flecha Abajo (Puerta Derecha) -->
+        <path
+            android:fillColor="#38BDF8"
+            android:pathData="M51,49 L51,43 L48,43 L51,46 L54,43 L51,43 Z" />
+
+        <!-- Base del Suelo -->
+        <path
+            android:strokeColor="#38BDF8"
+            android:strokeWidth="2.5"
+            android:strokeLineCap="round"
+            android:pathData="M1,66 H71" />
+
+        <!-- Marcador de Ubicación / Pin GPS en la esquina del tejado -->
+        <path
+            android:fillColor="#10B981"
+            android:strokeColor="#34D399"
+            android:strokeWidth="1.5"
+            android:pathData="M54,16 C54,10 59,5 65,5 C71,5 76,10 76,16 C76,23 65,28 65,28 C65,28 54,23 54,16 Z" />
+        <!-- Centro del Pin GPS (Círculo interior) -->
+        <path
+            android:fillColor="#0F172A"
+            android:pathData="M65,16 M65,13.5 C66.38,13.5 67.5,14.62 67.5,16 C67.5,17.38 66.38,18.5 65,18.5 C63.62,18.5 62.5,17.38 62.5,16 C62.5,14.62 63.62,13.5 65,13.5 Z" />
+
+        <!-- Candado de Seguridad / Verificación en el frontón del tejado -->
+        <group android:translateX="31" android:translateY="14">
+            <!-- Arco del candado -->
+            <path
+                android:strokeColor="#34D399"
+                android:strokeWidth="1.5"
+                android:strokeLineCap="round"
+                android:fillColor="#00000000"
+                android:pathData="M3,6 C3,2.5 5,1 7,1 C9,1 11,2.5 11,6" />
+            <!-- Cuerpo del candado -->
+            <path
+                android:fillColor="#10B981"
+                android:strokeColor="#34D399"
+                android:strokeWidth="1"
+                android:pathData="M1,6 H13 V12 H1 Z" />
+        </group>
+
+        <!-- Ondas de transmisión de señal inalámbrica arriba del tejado -->
+        <path
+            android:strokeColor="#34D399"
+            android:strokeWidth="1.2"
+            android:strokeLineCap="round"
+            android:fillColor="#00000000"
+            android:pathData="M31,1 C33,-0.5 39,-0.5 41,1" />
+        <path
+            android:strokeColor="#34D399"
+            android:strokeWidth="1.2"
+            android:strokeLineCap="round"
+            android:fillColor="#00000000"
+            android:pathData="M28,-2 C32,-4.5 40,-4.5 44,-2" />
+
+    </group>
+</vector>
